@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f7efe4" />
+    <meta
+      name="description"
+      content="하선이의 첫번째 생일 돌잔치에 여러분을 초대합니다. 2026년 8월 1일 오전 11시, 대전제이교회"
+    />
+    <meta property="og:title" content="하선이의 첫번째 생일 초대장" />
+    <meta
+      property="og:description"
+      content="2026년 8월 1일 오전 11시, 대전제이교회에서 만나요."
+    />
+    <meta property="og:image" content="assets/hero/sunny-9.jpg" />
+    <title>하선이의 첫번째 생일 초대장</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="invitation">
+      <section class="hero" aria-label="초대장 첫 화면">
+        <div class="hero__media">
+          <img
+            src="assets/hero/sunny-9.jpg"
+            alt="하선이 메인 사진"
+            class="hero__image"
+            fetchpriority="high"
+          />
+          <div class="hero__veil"></div>
+          <div class="hero__text">
+            <p class="eyebrow">First Birthday</p>
+            <h1>이하선</h1>
+            <p class="date-pill">2026. 08. 01. SAT</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro section">
+        <p class="kicker">하선이의 첫번째 생일</p>
+        <h2>하선이의 첫번째 생일에 여러분을 초대합니다.</h2>
+        <p class="message">
+          <span>작고 따뜻한 마음들이 모여 하선이의 첫 해를 환하게 채워주었습니다.</span>
+          <span>감사한 분들과 함께 첫 생일의 기쁨을 나누고 싶습니다.</span>
+        </p>
+      </section>
+
+      <section class="details section" aria-label="일시와 장소">
+        <div class="detail-row">
+          <span class="detail-label">일시</span>
+          <span class="detail-text">2026년 8월 1일 (토) 오전 11시</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">장소</span>
+          <span class="detail-text">대전제이교회</span>
+        </div>
+      </section>
+
+      <section class="gallery section" aria-label="하선이 사진 갤러리">
+        <div class="section-heading">
+          <p class="kicker">Gallery</p>
+          <h2>하선이의 순간들</h2>
+        </div>
+        <div class="gallery-frame">
+          <div class="gallery-track" id="galleryTrack" aria-live="polite"></div>
+          <button
+            class="gallery-control gallery-control--prev"
+            type="button"
+            aria-label="이전 사진"
+          >
+            ‹
+          </button>
+          <button
+            class="gallery-control gallery-control--next"
+            type="button"
+            aria-label="다음 사진"
+          >
+            ›
+          </button>
+        </div>
+        <div class="gallery-status" id="galleryStatus">1 / 29</div>
+      </section>
+
+      <section class="directions section" aria-label="오시는 길과 주차 안내">
+        <div class="section-heading">
+          <p class="kicker">Location</p>
+          <h2>오시는 길</h2>
+        </div>
+
+        <a
+          class="place-link"
+          href="https://naver.me/5XcjKlxx"
+          target="_blank"
+          rel="noopener"
+          aria-label="네이버 지도에서 대전제이교회 보기"
+        >
+          <span class="place-link__icon" aria-hidden="true">⌖</span>
+          <span class="place-link__body">
+            <strong>대전제이교회</strong>
+            <span>대전 유성구 지족북로66번길 47</span>
+          </span>
+          <span class="place-link__arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a
+          class="place-link"
+          href="https://naver.me/5chypkXU"
+          target="_blank"
+          rel="noopener"
+          aria-label="네이버 지도에서 투루파킹 대전지족점 주차장 보기"
+        >
+          <span class="place-link__icon" aria-hidden="true">P</span>
+          <span class="place-link__body">
+            <strong>주차 안내</strong>
+            <span>투루파킹 대전지족점 주차장</span>
+            <small>대전 유성구 지족동 1097-1</small>
+          </span>
+          <span class="place-link__arrow" aria-hidden="true">›</span>
+        </a>
+      </section>
+
+      <footer class="footer">
+        <p>2026. 08. 01.</p>
+        <strong>하선이의 첫 생일에 함께해주세요.</strong>
+      </footer>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+      <button class="lightbox__close" type="button" aria-label="닫기">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="이전 사진">‹</button>
+      <img class="lightbox__image" id="lightboxImage" alt="" />
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="다음 사진">›</button>
+      <p class="lightbox__count" id="lightboxCount"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
